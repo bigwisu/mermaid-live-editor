@@ -15,3 +15,8 @@
 /playwright-report/
 /blob-report/
 /playwright/.cache/
+
+# Firebase
+.firebase/
+.firebaserc
+.env
